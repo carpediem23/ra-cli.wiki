@@ -1,12 +1,3 @@
-# ra-cli
-
-A CLI tool for React and TypeScript developers to quickly generate components, types, interfaces, and hooks.
-
-## Need Contirbutors 📢📢📢
-
-## 🪲 Please create a issue if you want to contribute to this project.
-[https://github.com/carpediem23/ra-cli/issues](https://github.com/carpediem23/ra-cli/issues)
-
 ## Installation
 
 ```bash
